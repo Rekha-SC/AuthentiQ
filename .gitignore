@@ -1,0 +1,11 @@
+# Everything generated stays out of Git: letters, databases, private keys, demo passwords.
+# Only the trained model and its scores are kept.
+data/*
+!data/models/
+
+__pycache__/
+.venv/
+.env
+*.pem
+*.key
+*.zip

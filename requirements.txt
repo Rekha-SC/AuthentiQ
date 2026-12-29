@@ -1,0 +1,33 @@
+# Step 1-2: only the Python standard library.
+faker            # optional: richer fake names (the design doc's choice)
+
+# Step 3: issuance
+cryptography     # RSA-2048 signatures (classical, like an Indian DSC)
+dilithium-py     # ML-DSA-65 signatures (post-quantum, NIST FIPS 204), pure Python
+reportlab        # draws the PDF letters
+pdfplumber       # reads text back out of the PDFs; also installs pypdfium2 (PDF -> image)
+
+# Step 4: tampered letters and page images
+Pillow           # edits and saves page images and masks
+numpy            # compares images pixel by pixel in the checks
+
+# Step 5: employer connector APIs
+fastapi          # the employer's REST API (+ automatic /docs page)
+uvicorn          # the web server that runs a FastAPI app
+httpx            # how AuthentiQ calls the APIs (also used by FastAPI's TestClient)
+mcp<2            # Model Context Protocol server; version 2 renamed its API, so we stay on 1.x
+
+# Step 6: consent
+pyjwt            # signed consent tokens (JWT, RS256) that employers check
+
+# Step 8: security (gateway + BFF)
+python-multipart # lets FastAPI receive uploaded letters (multipart forms)
+
+# Step 9: portal
+streamlit        # the HR and candidate screens (it talks only to the BFF)
+
+# Step 10: tamper CNN, heatmap, Gen AI report
+scikit-learn     # precision, recall, F1, ROC AUC
+scipy            # finds the connected hot areas of a heatmap
+torch            # the CNN. On Windows, pip installs the CPU build (about 200 MB); no GPU needed
+# The Gen AI report calls Claude with httpx (already above): no extra package.

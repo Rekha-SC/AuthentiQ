@@ -1,0 +1,12 @@
+# Streamlit's own theme: the AuthentiQ colours, taken from the logo.
+# Streamlit reads this file when you run  streamlit run portal_app.py  from this folder.
+[theme]
+base = "light"
+primaryColor = "#0E1B2E"              # ink navy: buttons, focus rings, selected options
+backgroundColor = "#F6F4EF"           # warm paper
+secondaryBackgroundColor = "#FFFFFF"  # inputs and widgets
+textColor = "#1B2333"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"               # hides Streamlit's developer menu from HR users

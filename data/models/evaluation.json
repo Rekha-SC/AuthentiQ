@@ -1,0 +1,34 @@
+{
+  "ELA baseline": {
+    "precision": 0.5,
+    "recall": 0.49333333333333335,
+    "f1": 0.4966442953020134,
+    "roc_auc": 0.5,
+    "threshold": 0.2183,
+    "pixel_iou": 0.0,
+    "pixel_f1": 0.0,
+    "recall_by_tamper_type": {
+      "font_swap": 0.4473684210526316,
+      "number_change": 0.5730337078651685,
+      "pasted_text": 0.3939393939393939,
+      "text_change": 0.46153846153846156
+    },
+    "pages": 450
+  },
+  "Tamper CNN": {
+    "precision": 0.9459459459459459,
+    "recall": 0.9333333333333333,
+    "f1": 0.9395973154362416,
+    "roc_auc": 0.9848395061728394,
+    "threshold": 0.9995,
+    "pixel_iou": 0.5930392587942815,
+    "pixel_f1": 0.7207040673354342,
+    "recall_by_tamper_type": {
+      "font_swap": 0.9210526315789473,
+      "number_change": 0.9325842696629213,
+      "pasted_text": 1.0,
+      "text_change": 0.9076923076923077
+    },
+    "pages": 450
+  }
+}

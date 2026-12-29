@@ -1,0 +1,105 @@
+{
+  "threshold": 0.9995,
+  "trained_at": "2026-12-22T10:42:29+00:00",
+  "quick_run": false,
+  "epochs": 15,
+  "crop_size": 192,
+  "batch_size": 8,
+  "learning_rate": 0.001,
+  "parameters": 333986,
+  "device": "cuda",
+  "training_minutes": 10.6,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.5494,
+      "val_loss": 1.3718
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.2572,
+      "val_loss": 1.1628
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0819,
+      "val_loss": 1.0431
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.9685,
+      "val_loss": 0.9319
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.827,
+      "val_loss": 0.8403
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.778,
+      "val_loss": 0.7526
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.7091,
+      "val_loss": 0.71
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6408,
+      "val_loss": 0.679
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6079,
+      "val_loss": 0.6531
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.5556,
+      "val_loss": 0.6263
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.5267,
+      "val_loss": 0.6185
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.5102,
+      "val_loss": 0.6054
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.4927,
+      "val_loss": 0.5739
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.471,
+      "val_loss": 0.5807
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.481,
+      "val_loss": 0.5779
+    }
+  ],
+  "validation": {
+    "precision": 0.933920704845815,
+    "recall": 0.9422222222222222,
+    "f1": 0.9380530973451328,
+    "roc_auc": 0.9825283950617284,
+    "threshold": 0.9995,
+    "pixel_iou": 0.5849555721055815,
+    "pixel_f1": 0.7163846489303642,
+    "recall_by_tamper_type": {
+      "font_swap": 1.0,
+      "number_change": 0.9642857142857143,
+      "pasted_text": 1.0,
+      "text_change": 0.8611111111111112
+    },
+    "pages": 450
+  }
+}

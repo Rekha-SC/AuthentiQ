@@ -1,0 +1,136 @@
+/* theme.css — the AuthentiQ look (design canvas "AuthentiQ portal theme"), applied to Streamlit.
+   Colours come from the logo: ink navy #0E1B2E and seal gold #C9A227.
+   Two kinds of rule:
+     1. Streamlit's own parts, found by their data-testid (sidebar, buttons, page width)
+     2. AuthentiQ's components (.aq-...), drawn by portal/components.py                         */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap');
+
+/* ---------- 1. Streamlit's parts ---------- */
+html, body, .stApp, button, input, textarea, select, [data-testid="stMarkdownContainer"] { font-family: 'Inter', system-ui, sans-serif; }
+.stApp { background: #F6F4EF; }
+[data-testid="stHeader"] { background: transparent; }
+.block-container { padding-top: 1.6rem; padding-bottom: 1rem; max-width: 1180px; }
+
+[data-testid="stSidebar"] { background: #0E1B2E; }
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"], [data-testid="stSidebar"] p { color: #E6EAF1; }
+[data-testid="stSidebar"] .stButton > button {
+  width: 100%; justify-content: flex-start; height: 44px; border: 0; border-radius: 10px;
+  background: transparent; color: #C9D1DE; font-size: 14px; box-shadow: none; }
+[data-testid="stSidebar"] .stButton > button:hover { background: #15253C; color: #FFFFFF; }
+[data-testid="stSidebar"] .stButton > button[kind="primary"],
+[data-testid="stSidebar"] .stButton > button[data-testid="stBaseButton-primary"] { background: #1B2D47; color: #FFFFFF; font-weight: 600; }
+[data-testid="stSidebar"] .stButton > button p { color: inherit; }
+
+.stButton > button, .stFormSubmitButton > button, .stDownloadButton > button { border-radius: 10px; min-height: 44px; font-weight: 600; }
+[data-testid="stForm"] { background: #FFFFFF; border: 1px solid #E8E3D8; border-radius: 16px; padding: 20px 22px; }
+[data-baseweb="input"], [data-baseweb="select"] > div { border-radius: 10px; }
+[data-testid="stImage"] img { border-radius: 10px; }
+
+/* ---------- 2. AuthentiQ components ---------- */
+.aq-brand { display: flex; align-items: center; gap: 10px; margin: 4px 0 18px; }
+.aq-brand img { width: 42px; height: 42px; border-radius: 8px; }
+.aq-wordmark { font-family: 'DM Serif Display', Georgia, serif; font-size: 24px; color: #E6EAF1; }
+.aq-wordmark span, .aq-gold { color: #C9A227; }
+.aq-nav-label { font-size: 11px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; color: #8392AB !important; margin: 4px 0 2px 4px; }
+.aq-account { display: flex; align-items: center; gap: 12px; padding: 12px; background: #15253C; border-radius: 12px; margin-top: 18px; }
+.aq-avatar { width: 38px; height: 38px; border-radius: 50%; background: #C9A227; color: #0E1B2E !important; font-weight: 700;
+  display: flex; align-items: center; justify-content: center; flex: none; }
+.aq-account small { display: block; color: #8392AB !important; font-size: 12px; }
+
+.aq-topline { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+  font-size: 13px; color: #6B7486; padding-bottom: 12px; border-bottom: 1px solid #E8E3D8; margin-bottom: 18px; }
+.aq-topline b { color: #0E1B2E; }
+.aq-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #1E9E5A; margin-right: 6px; }
+.aq-title { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 38px; line-height: 1.1; color: #0E1B2E; margin: 0 0 6px; }
+.aq-sub { font-size: 15px; color: #5A6478; margin: 0 0 18px; }
+.aq-h2 { font-size: 16px; font-weight: 600; color: #0E1B2E; margin: 0 0 4px; }
+.aq-muted { font-size: 13px; color: #6B7486; }
+
+.aq-card { background: #FFFFFF; border: 1px solid #E8E3D8; border-radius: 16px; padding: 20px 22px; margin-bottom: 16px; }
+.aq-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 18px; }
+.aq-stat { background: #FFFFFF; border: 1px solid #E8E3D8; border-radius: 14px; padding: 16px 18px; }
+.aq-stat .label { font-size: 13px; color: #6B7486; }
+.aq-stat .value { font-size: 28px; font-weight: 700; margin-top: 4px; }
+.aq-stat .note { font-size: 12px; color: #6B7486; }
+
+.aq-pill { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+.aq-good { color: #136C3A; background: #E7F4EC; }  .aq-bad { color: #FFFFFF; background: #B42318; }
+.aq-warn { color: #8A6C0E; background: #F7EFD6; }  .aq-info { color: #0E6E6A; background: #E3F2F0; }
+.aq-muted-pill { color: #5A6478; background: #EEEBE4; } .aq-gold-pill { color: #0E1B2E; background: #F5EFDC; }
+.tone-navy { color: #0E1B2E; } .tone-good { color: #136C3A; } .tone-bad { color: #B42318; }
+.tone-warn { color: #8A6C0E; } .tone-info { color: #0E6E6A; } .tone-muted { color: #6B7486; }
+
+.aq-steps { list-style: none; margin: 0 0 16px; padding: 16px 20px; background: #FFFFFF; border: 1px solid #E8E3D8;
+  border-radius: 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.aq-steps li { display: flex; align-items: center; gap: 10px; }
+.aq-step-mark { width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  flex: none; font-weight: 700; font-size: 14px; }
+.aq-step-done { background: #E7F4EC; color: #136C3A; } .aq-step-bad { background: #B42318; color: #FFFFFF; }
+.aq-step-todo { background: #EEEBE4; color: #6B7486; }
+.aq-steps b { display: block; font-size: 13px; } .aq-steps span.when { font-size: 12px; color: #6B7486; }
+
+.aq-hero { display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; }
+.aq-hero-main { flex: 2 1 360px; display: flex; gap: 16px; align-items: flex-start; }
+.aq-hero-icon { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center;
+  flex: none; font-size: 24px; font-weight: 700; }
+.aq-hero h2 { margin: 0 0 6px; font-size: 22px; font-weight: 700; }
+.aq-hero p { margin: 0; font-size: 15px; line-height: 1.5; color: #3B4558; }
+.aq-hero-side { flex: 1 1 240px; }
+.aq-bar { height: 10px; border-radius: 999px; background: #F3D9D5; overflow: hidden; margin: 8px 0 10px; }
+.aq-bar div { height: 100%; background: #1E9E5A; }
+
+.aq-table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; }
+.aq-table thead th { text-align: left; padding: 10px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.6px;
+  text-transform: uppercase; color: #6B7486; background: #FAF8F3; }
+.aq-table td, .aq-table tbody th { padding: 12px; border-bottom: 1px solid #EFEBE3; text-align: left; font-weight: 400; color: #1B2333; }
+.aq-table tbody th { font-weight: 500; }
+.aq-table tbody tr:last-child td, .aq-table tbody tr:last-child th { border-bottom: none; }
+.aq-table .mono { font-family: ui-monospace, Menlo, monospace; font-size: 13px; }
+.aq-table tr.aq-row-bad th, .aq-table tr.aq-row-bad td { background: #FDF0EE; color: #8F1D14; font-weight: 600; }
+.aq-table .right, .aq-table thead th.right { text-align: right; }
+.aq-table-box { overflow-x: auto; border: 1px solid #E8E3D8; border-radius: 16px; background: #FFFFFF; margin-bottom: 16px; }
+
+.aq-legend { display: flex; align-items: center; gap: 10px; font-size: 12px; color: #6B7486; margin: 8px 0; }
+.aq-legend div { flex: 1; height: 6px; border-radius: 999px; background: linear-gradient(90deg, #F3E9E7, #C62828); }
+.aq-next { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+.aq-next div { background: #FAF8F3; border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.5; color: #2A3345; }
+.aq-next b { display: block; font-size: 12px; color: #8A6C0E; margin-bottom: 4px; letter-spacing: 0.5px; }
+.aq-note { display: flex; gap: 10px; background: #E6F3F1; border-radius: 12px; padding: 14px 16px; font-size: 13px;
+  line-height: 1.5; color: #0B4F4B; margin: 8px 0 16px; }
+.aq-note svg { color: #0E6E6A; margin-top: 1px; }
+.aq-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: 12px; color: #6B7486;
+  border-top: 1px solid #E8E3D8; padding-top: 16px; margin-top: 28px; }
+
+.aq-login { background: #0E1B2E; color: #E6EAF1; border-radius: 20px; padding: 44px 44px; min-height: 560px; box-sizing: border-box; }
+.aq-login .aq-wordmark { font-size: 28px; }
+.aq-login h1 { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1.15; color: #FFFFFF; margin: 28px 0 14px; }
+.aq-login p.lead { font-size: 16px; line-height: 1.6; color: #B4BFD0; margin: 0 0 26px; }
+.aq-promise { display: flex; gap: 14px; margin-bottom: 16px; }
+.aq-promise .icon { width: 40px; height: 40px; border-radius: 10px; background: #1B2D47; color: #C9A227; display: flex;
+  align-items: center; justify-content: center; flex: none; font-weight: 700; }
+.aq-promise b { display: block; color: #FFFFFF; font-size: 15px; } .aq-promise span { font-size: 14px; color: #9FACC2; }
+
+.aq-phone-head { display: flex; align-items: center; gap: 10px; background: #0E1B2E; border-radius: 16px; padding: 12px 16px; margin-bottom: 18px; }
+.aq-phone-head img { width: 30px; height: 30px; border-radius: 6px; }
+.aq-phone-head .aq-wordmark { font-size: 20px; }
+.aq-phone-head .secure { margin-left: auto; font-size: 12px; color: #9FD8CF; display: flex; align-items: center; gap: 5px; }
+.aq-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 1.2px; text-transform: uppercase; color: #8A6C0E; }
+.aq-dl { background: #FFFFFF; border: 1px solid #E8E3D8; border-radius: 14px; padding: 4px 16px; margin: 12px 0; }
+.aq-dl div { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid #F0ECE4; font-size: 13px; }
+.aq-dl div:last-child { border-bottom: none; }
+.aq-dl dt { color: #6B7486; } .aq-dl dd { margin: 0; font-weight: 600; text-align: right; }
+.aq-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+.aq-chips span { font-size: 12px; background: #FFFFFF; border: 1px solid #E2DDD2; border-radius: 999px; padding: 4px 9px; }
+
+/* candidate page: the demo phone inbox, and a large centred code box */
+.aq-inbox { background: #0E1B2E; border-radius: 24px; padding: 18px 16px; margin-top: 4px; }
+.aq-inbox-head { display: flex; align-items: center; justify-content: center; gap: 6px; color: #9FACC2; font-size: 12px;
+  letter-spacing: 1px; text-transform: uppercase; margin-bottom: 14px; }
+.aq-sms { margin-bottom: 14px; }
+.aq-sms .meta { font-size: 11px; color: #8392AB; margin: 0 0 4px 6px; }
+.aq-sms .bubble { background: #1B2D47; color: #E6EAF1; border-radius: 16px 16px 16px 4px; padding: 10px 12px;
+  font-size: 13px; line-height: 1.45; overflow-wrap: anywhere; }
+.aq-sms .code { display: inline-block; margin-top: 6px; background: #C9A227; color: #0E1B2E; border-radius: 10px;
+  padding: 6px 14px; font-size: 22px; font-weight: 700; letter-spacing: 5px; }
+.aq-sms-empty { color: #9FACC2; font-size: 13px; text-align: center; margin: 24px 0; }
+[data-testid="stTextInput"] input[maxlength="6"] { text-align: center; font-size: 22px; font-weight: 600; letter-spacing: 8px; }
